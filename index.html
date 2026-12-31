@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Lumière Estética Avançada — Conceito Demonstrativo</title>
+<meta name="description" content="Conceito demonstrativo de site premium para clínica de estética fictícia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div id="tourBar"></div>
+
+<header id="header">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Lumière Estética Avançada">
+      <span class="monogram">L</span>
+      <span><b>LUMIÈRE</b><small>Estética Avançada</small></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="#experiencia">Experiência</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#protocolo">Protocolo</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <button id="tourBtn" type="button" title="Modo apresentação: rola sozinho pelas seções, ideal para gravar vídeo">
+      <span class="dot"></span><span class="txt">Apresentação</span><span aria-hidden="true">▶</span>
+    </button>
+    <a class="btn btn-gold btn-nav" href="#agendar">Agendar</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="hero-anim">
+      <p class="eyebrow">Clínica boutique · Conceito demonstrativo</p>
+      <h1>A beleza,<br>tratada como <em>arte.</em></h1>
+      <p class="lead">Protocolos personalizados, tecnologia de ponta e um ritual de cuidado pensado nos mínimos detalhes — do primeiro olhar ao último toque.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#agendar">Agendar avaliação</a>
+        <a class="btn btn-ghost" href="#tratamentos">Ver tratamentos</a>
+      </div>
+      <div class="hero-pills">
+        <span>✦ Avaliação personalizada</span>
+        <span>✦ Hora marcada</span>
+        <span>✦ Ambiente reservado</span>
+      </div>
+    </div>
+    <figure class="arch-wrap" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 128 128">
+        <defs><path id="circ" d="M64,64 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+        <text><textPath href="#circ">Lumière · Estética Avançada · Lumière ·</textPath></text>
+      </svg>
+      <div class="arch">
+        <div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div>
+        <div class="orb"></div><div class="stem"></div>
+        <figcaption>“Realçar, nunca transformar.”</figcaption>
+      </div>
+    </figure>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">Deslize</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</div>
+
+<!-- EXPERIÊNCIA -->
+<section class="section" id="experiencia">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">A experiência Lumière</p>
+      <h2>Um ritual, <em>três tempos</em></h2>
+      <p>Cada visita é desenhada como uma pausa no seu dia: escuta, precisão e um pós-cuidado que continua em casa.</p>
+    </div>
+    <div class="pillars">
+      <article class="pillar reveal"><div class="num">I.</div><h3>Escuta &amp; avaliação</h3>
+        <p>Começamos entendendo sua pele, sua rotina e o resultado que você imagina — sem pressa e sem fórmulas prontas.</p></article>
+      <article class="pillar reveal d1"><div class="num">II.</div><h3>Protocolo sob medida</h3>
+        <p>Combinamos técnicas e ativos em um plano exclusivo, ajustado sessão a sessão conforme a resposta da sua pele.</p></article>
+      <article class="pillar reveal d2"><div class="num">III.</div><h3>Cuidado contínuo</h3>
+        <p>Você sai com orientações claras de home care e acompanhamento próximo entre uma visita e outra.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- TRATAMENTOS -->
+<section class="section" id="tratamentos">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Tratamentos</p>
+      <h2>Escolha o seu <em>momento</em></h2>
+      <p>Filtre por categoria, explore os detalhes e selecione um tratamento para já deixar o agendamento pré-preenchido.</p>
+    </div>
+    <div class="filters reveal" role="tablist" aria-label="Filtrar tratamentos">
+      <button class="chip active" data-filter="todos" type="button">Todos</button>
+      <button class="chip" data-filter="facial" type="button">Facial</button>
+      <button class="chip" data-filter="corporal" type="button">Corporal</button>
+      <button class="chip" data-filter="bemestar" type="button">Bem-estar</button>
+    </div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<!-- ANTES / DEPOIS -->
+<section class="section" id="resultados">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow" style="color:var(--gold-2)">Resultados</p>
+      <h2>Arraste e <em>veja a luz voltar</em></h2>
+      <p>Representação artística e ilustrativa do conceito de luminosidade — sem fotos de pessoas, feita só com cor e luz.</p>
+    </div>
+    <div class="ba-grid">
+      <div class="reveal">
+        <div class="ba" id="ba" role="slider" aria-label="Comparar antes e depois (ilustrativo)" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+          <div class="side before"><div class="glow"></div></div>
+          <div class="side after"><div class="glow"></div></div>
+          <span class="lbl lbl-a">Antes</span><span class="lbl lbl-d">Depois</span>
+          <div class="handle"><div class="knob">⇔</div></div>
+        </div>
+        <p class="ba-note">Imagem ilustrativa gerada com gradientes. Resultados reais variam de pessoa para pessoa e são avaliados individualmente.</p>
+      </div>
+      <div class="ba-copy reveal d1">
+        <h3>Luminosidade que se <em>constrói</em>, sessão a sessão</h3>
+        <p>Nenhum protocolo sério promete milagres. O que oferecemos é método: avaliação criteriosa, constância e ajustes finos ao longo do caminho.</p>
+        <ul class="ba-list">
+          <li>Plano desenhado para o seu tipo de pele e objetivo</li>
+          <li>Registro fotográfico de acompanhamento a cada etapa</li>
+          <li>Orientações de home care para potencializar o cuidado</li>
+          <li>Reavaliação periódica, sem compromisso de continuidade</li>
+        </ul>
+        <div style="margin-top:30px"><a class="btn btn-gold" href="#protocolo">Montar meu protocolo</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROTOCOLO -->
+<section class="section" id="protocolo">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Seletor de protocolo</p>
+      <h2>Descubra o plano <em>ideal para você</em></h2>
+      <p>Responda em segundos e veja uma sugestão demonstrativa de protocolo. A definição final acontece na avaliação presencial.</p>
+    </div>
+    <div class="proto reveal">
+      <div class="proto-form">
+        <h3>Conte pra gente</h3>
+        <p>Três escolhas e montamos uma sugestão na hora.</p>
+        <div class="q"><span>Seu objetivo principal</span>
+          <div class="opts" data-group="goal">
+            <button class="opt active" data-value="radiancia" type="button">✦ Radiância</button>
+            <button class="opt" data-value="firmeza" type="button">Firmeza</button>
+            <button class="opt" data-value="contorno" type="button">Contorno corporal</button>
+            <button class="opt" data-value="relax" type="button">Relaxamento</button>
+          </div></div>
+        <div class="q"><span>Tempo por sessão</span>
+          <div class="opts" data-group="time">
+            <button class="opt" data-value="45" type="button">Até 45 min</button>
+            <button class="opt active" data-value="60" type="button">Cerca de 1h</button>
+            <button class="opt" data-value="90" type="button">1h30 de ritual</button>
+          </div></div>
+        <div class="q"><span>Ritmo desejado</span>
+          <div class="opts" data-group="pace">
+            <button class="opt" data-value="leve" type="button">Leve e gradual</button>
+            <button class="opt active" data-value="equilibrado" type="button">Equilibrado</button>
+            <button class="opt" data-value="intensivo" type="button">Intensivo</button>
+          </div></div>
+      </div>
+      <div class="proto-result" id="protoResult" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="section" id="depoimentos">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-inline:auto;text-align:center">
+      <p class="eyebrow">Quem já viveu</p>
+      <h2>Palavras de <em>quem passou por aqui</em></h2>
+    </div>
+    <div class="carousel reveal" id="carousel">
+      <div class="track" id="track"></div>
+    </div>
+    <div class="dots" id="dots"></div>
+    <p class="demo-tag">Depoimentos fictícios, criados apenas para esta demonstração.</p>
+  </div>
+</section>
+
+<!-- VISITA + FAQ -->
+<section class="section" id="visita" style="padding-top:20px">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Visite-nos</p>
+      <h2>Horários &amp; <em>dúvidas frequentes</em></h2>
+    </div>
+    <div class="visit">
+      <aside class="visit-card reveal">
+        <h3>Funcionamento</h3>
+        <ul class="hours">
+          <li><span>Segunda a sexta</span><b>9h — 19h</b></li>
+          <li><span>Sábado</span><b>9h — 14h</b></li>
+          <li><span>Domingo</span><b>Fechado</b></li>
+        </ul>
+        <p>📍 Av. das Palmeiras, 1000 — Bairro Jardim<br><small>(endereço fictício, apenas para demonstração)</small></p>
+        <p>Atendimento exclusivamente com hora marcada, para que cada visita seja só sua.</p>
+      </aside>
+      <div class="faq reveal d1" id="faq"></div>
+    </div>
+  </div>
+</section>
+
+<!-- AGENDAMENTO -->
+<section class="section" id="agendar">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow" style="color:var(--gold-2)">Agendamento</p>
+      <h2>Reserve o seu <em>momento</em></h2>
+      <p>Preencha em menos de um minuto e veja a confirmação na tela. Nesta demonstração, nada é enviado de verdade.</p>
+    </div>
+    <div class="book-grid">
+      <div class="book-copy reveal">
+        <h3>Como funciona o <em>primeiro passo</em></h3>
+        <p>A primeira visita é uma avaliação completa, sem compromisso de fechar pacote.</p>
+        <ol class="steps">
+          <li><span class="n">1</span><span>Você escolhe tratamento, dia e horário aqui na página.</span></li>
+          <li><span class="n">2</span><span>A clínica confirma e reserva a sala exclusivamente para você.</span></li>
+          <li><span class="n">3</span><span>Na avaliação, desenhamos juntos o protocolo ideal.</span></li>
+        </ol>
+      </div>
+      <form class="book reveal d1" id="bookForm" novalidate>
+        <div id="formFields">
+          <h3>Agendar avaliação</h3>
+          <p>Campos com * são obrigatórios.</p>
+          <div class="field" id="f-nome">
+            <label for="nome">Nome completo *</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?">
+            <p class="err">Conte pra gente o seu nome (mínimo 3 letras).</p>
+          </div>
+          <div class="two">
+            <div class="field" id="f-tel">
+              <label for="telefone">WhatsApp *</label>
+              <input id="telefone" name="telefone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(00) 90000-0000">
+              <p class="err">Informe um número válido com DDD.</p>
+            </div>
+            <div class="field" id="f-email">
+              <label for="email">E-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com">
+              <p class="err">Esse e-mail parece incompleto.</p>
+            </div>
+          </div>
+          <div class="two">
+            <div class="field" id="f-trat">
+              <label for="tratamento">Tratamento *</label>
+              <select id="tratamento" name="tratamento"></select>
+              <p class="err">Escolha um tratamento.</p>
+            </div>
+            <div class="field" id="f-data">
+              <label for="data">Data preferida *</label>
+              <input id="data" name="data" type="date">
+              <p class="err">Escolha uma data a partir de hoje.</p>
+            </div>
+          </div>
+          <div class="field" id="f-hora">
+            <label>Horário *</label>
+            <div class="times" id="times"></div>
+            <p class="err">Selecione um horário.</p>
+          </div>
+          <div class="field">
+            <label for="obs">Algo que devemos saber?</label>
+            <textarea id="obs" name="obs" placeholder="Ex.: primeira vez em clínica de estética, pele sensível..."></textarea>
+          </div>
+          <label class="consent">
+            <input type="checkbox" id="consent">
+            <span>Autorizo o contato da clínica para confirmar este agendamento. *</span>
+          </label>
+          <p class="err" id="consentErr">É preciso autorizar o contato para continuar.</p>
+          <button class="btn btn-gold" type="submit">Confirmar agendamento ✦</button>
+        </div>
+        <div class="confirm" id="confirmBox" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#inicio"><span class="monogram">L</span>
+          <span><b>LUMIÈRE</b><small>Estética Avançada</small></span></a>
+        <p style="margin-top:18px;max-width:320px">Uma clínica boutique onde tecnologia e ritual se encontram para realçar a sua melhor versão.</p>
+      </div>
+      <div><h4>Navegue</h4>
+        <ul>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#tratamentos">Tratamentos</a></li>
+          <li><a href="#resultados">Resultados</a></li>
+          <li><a href="#agendar">Agendar avaliação</a></li>
+        </ul></div>
+      <div><h4>Atendimento</h4>
+        <ul>
+          <li>Seg a sex · 9h às 19h</li>
+          <li>Sábado · 9h às 14h</li>
+          <li>Av. das Palmeiras, 1000</li>
+          <li>Bairro Jardim</li>
+        </ul></div>
+    </div>
+    <p class="legal">Conceito demonstrativo: a Lumière, seus tratamentos, depoimentos, horários e endereço são fictícios, criados apenas para apresentação de portfólio. Nenhum dado preenchido nesta página é enviado ou armazenado.</p>
+  </div>
+</footer>
+
+<a id="floatBtn" href="#agendar">✦ Agendar avaliação</a>
+<button id="tourStop" type="button">■ Parar apresentação</button>
+<div id="tourCaption" aria-hidden="true"></div>
+
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
